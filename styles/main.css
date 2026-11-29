@@ -2,7 +2,14 @@ body{
   background-color: rgb(10, 10, 10);
   font-family: 'DM Sans', sans-serif;
 }
-
+.main{
+  background-color: aqua;
+  padding: 30px 30px;
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
 .title{
   
   font-size: 100px;
@@ -71,7 +78,7 @@ body{
   font-weight: 400;
    flex: 1;
    transition: 0.3s;
-   margin-left: 50px;
+   
    font-family: 'DM Sans', sans-serif;
   
 }
@@ -87,7 +94,7 @@ body{
   font-weight: 400;
   cursor: pointer;
   transition: 0.3s;
-  margin-left: 20px;
+ 
   font-weight: bold;
   font-family: 'DM Sans', sans-serif;
 }
@@ -103,4 +110,55 @@ body{
   gap: 20px;
   display: flex;
   margin-left: 130px;
+}
+.moodgrid{
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 20px;
+}
+.moodButton{
+  background-color: white;
+  padding: 30px 60px;
+  border: none;
+  border-radius: 50px;
+  font-size: 30px;
+  font-weight: 400;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: bold;
+  font-family: 'DM Sans', sans-serif;
+  width: 300px;
+  box-sizing: border-box;
+  
+}
+.moodButton:hover{
+  
+  transform: scale(0.7);
+  
+}
+.moodButton:active{
+  background-color: rgb(0, 0, 0);
+  color: white;
+}
+
+.moods{
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+}
+.backButton{
+  padding: 10px 50px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 30px;
+  margin-top: 30px;
+  background-color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+}
+.hidden{
+  display: none;
 }
