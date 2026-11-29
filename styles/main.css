@@ -1,0 +1,106 @@
+body{
+  background-color: rgb(10, 10, 10);
+  font-family: 'DM Sans', sans-serif;
+}
+
+.title{
+  
+  font-size: 100px;
+  font-weight: 700;
+  color: antiquewhite;
+  margin-bottom: 0px;
+   font-family: 'Space Grotesk', sans-serif;
+ 
+}
+.tagLine{
+  font-size: 30px;
+  font-weight: 500;
+  color: rgb(255, 254, 253);
+  margin-top: 0px;
+  font-family: 'DM Sans', sans-serif;
+}
+.mainName{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin-top: 100px;
+  gap: 0px;
+  margin-bottom: 50px;
+  
+}
+.selectionContainer{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+.or{
+ color: white;
+ font-size: 40px;
+ 
+}
+.moodSelector{
+  background-color: white;
+  padding: 30px 60px;
+  border: none;
+  border-radius: 50px;
+  font-size: 30px;
+  font-weight: 400;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: bold;
+  font-family: 'DM Sans', sans-serif;
+}
+.moodSelector:hover{
+ background-color: black;
+  color: white;  
+
+}
+.moodSelector:active{
+  
+  transform: scale(.5);
+  
+}
+.searchMood{
+  background-color: white;
+  padding: 20px 60px;
+  border: none;
+  border-radius: 50px;
+  font-size: 30px;
+  font-weight: 400;
+   flex: 1;
+   transition: 0.3s;
+   margin-left: 50px;
+   font-family: 'DM Sans', sans-serif;
+  
+}
+.searchMood:hover{
+  border-radius: 10px;
+}
+.Go{
+ background-color: rgb(255, 228, 122);
+  padding: 10px 50px;
+  border: none;
+  border-radius: 50px;
+  font-size: 30px;
+  font-weight: 400;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-left: 20px;
+  font-weight: bold;
+  font-family: 'DM Sans', sans-serif;
+}
+.Go:hover{
+   background-color: rgb(12, 12, 12);
+   color: rgb(255, 228, 122);
+}
+.Go:active{
+  transform: scale(.5);
+}
+.searchContainer{
+  flex-direction: row;
+  gap: 20px;
+  display: flex;
+  margin-left: 130px;
+}
