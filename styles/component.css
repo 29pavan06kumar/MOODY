@@ -1,0 +1,118 @@
+.songsList{
+ max-width: 750px;
+ display: grid;
+  margin: 30px auto;
+  justify-content: center;
+  align-items: center;
+ 
+}
+.tagLineSong{
+  display: grid;
+  justify-content: center;
+  align-items: center;
+  font-size: 30px;
+  font-weight: 500;
+  color: rgb(255, 254, 253);
+  margin-top: 0px;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.Song{
+  display: grid;
+   justify-content: center;
+  grid-template-columns: 150px 1fr 55px 45px;
+   gap: 30px;
+}
+.songName {
+  color: white;
+} 
+.songDuration{
+  color: white;
+}
+.cover{
+  height: 130px;
+  width: 130px;
+  
+  border-radius: 20px;
+}
+.songTitle{
+  font-family: 'DM Sans', sans-serif;
+ font-size: 40px;
+  margin-bottom: 0px;
+  margin-top: 0px;
+}
+.artistName{
+  font-family: 'DM Sans', sans-serif;
+  font-size: 30px;
+  margin-bottom: 0px;
+  margin-top: 5px;
+}
+.songDuration{
+ font-family: 'DM Sans', sans-serif;
+  font-size: 30px;
+  margin-bottom: 0px;
+  margin-top: 5px; 
+  font-weight: bold;
+  margin-left: 20px;
+  margin-top: 0px;
+}
+.playButton {
+  width: 58px;
+  height: 58px;
+
+  display: grid;
+  justify-content: center;
+  align-items: center;
+
+  border: none;
+  border-radius: 50%;
+
+  background-color: white;
+  color: black;
+
+  font-size: 25px;
+  padding: 0;
+
+  cursor: pointer;
+  flex-shrink: 0;
+
+  margin-left: 30px;
+}
+.backButtonsongs {
+ display: block;
+  width : fit-content;
+
+  margin: 30px auto;
+  font-size: 30px;
+  font-weight: 500;
+  color: rgb(0, 0, 0);
+  margin-top: 0px;
+  font-family: 'DM Sans', sans-serif;
+  padding: 10px 50px;
+  
+  background-color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.backButtonsongs:hover{
+  transform:  scale(0.7);
+}
+.noResults{
+ display: grid;
+  justify-content: center;
+  align-items: center;
+  font-size: 30px;
+  font-weight: 500;
+  color: rgb(255, 254, 253);
+  margin-top: 0px;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.hidden{
+  display: none;
+}
+
+
+

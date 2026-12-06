@@ -3,6 +3,8 @@
   <head>
     <title>MOODY</title>
     <link rel="stylesheet" href="./styles/main.css">
+    <link rel="stylesheet" href="./styles/component.css">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
@@ -15,41 +17,53 @@
       <p class="title">MOODY</p>
       <p class="tagLine">Dont worry to choose next song</p>
     </div>
-    <div class="main">
-    <div class="initialOptions">
-      <div class="selectionContainer">
-        <button class="moodSelector">Choose Mood</button>
-        
-        <p class="or">Or</p>
-        
-        <div class="searchContainer">
-        
-          <input class="searchMood" type="text"
-          placeholder="Tell use what happened">
-        
-        
-          <button class="Go">Go</button>
+     <div class="main">
+        <div class="initialOptions">
+          <div class="selectionContainer">
+              <button class="moodSelector">Choose Mood</button>
+              
+              <p class="or">Or</p>
+              
+              <form class="searchContainer">
+              
+               <input class="searchMood" type="text"
+                placeholder="Tell use what happened">
+              
+              
+                <button class="Go">submit</button>
+              </form>
+          </div>
         </div>
-     </div>
-    </div>
-   <div class=" hidden moods js-mood-buttons">
-    
-    <p  class="tagLine">How are you feeling?</p>
-    
-    <div class="moodgrid">
-    <button class="moodButton">sad</button>
-    <button class="moodButton">Happy</button>
-    <button class="moodButton" >Love</button>
-    <button class="moodButton">Heart break</button>
-    <button class="moodButton">Motivation</button>
-    <button class="moodButton">Gym</button>
-    </div>
+        <div class=" hidden moods js-mood-buttons">
+      
+         <p  class="tagLine">How are you feeling?</p>
+        
+           <div class="moodgrid">
+              <button class="moodButton">sad</button>
+              <button class="moodButton">Happy</button>
+              <button class="moodButton" >Love</button>
+              <button class="moodButton">Heart break</button>
+              <button class="moodButton">Motivation</button>
+              <button class="moodButton">Gym</button>
+           </div>
 
-    <button class="backButton">&larr; Back</button>
+          <button class="backButton">&larr; Back</button>
+        
+        </div>
+        <p  class="tagLineSong hidden">Here's your song list:</p>
+        
+        <div class=" hidden songsList">
+          <div class="songResults"></div>
+          <div class="noResults hidden">Oops! No matches found . Try something else</div>
     
+       </div>
+       <button class=" hidden backButtonsongs">&larr; Back</button>
+       
+          
+        
+        
    </div>
-   </div>
-    
-   <script src="scripts/main.js"></script>
+   
+   <script src="scripts/main.js" type="module"></script>
   </body>
 </html>

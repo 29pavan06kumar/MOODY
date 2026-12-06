@@ -1,15 +1,9 @@
 body{
   background-color: rgb(10, 10, 10);
   font-family: 'DM Sans', sans-serif;
+  padding-top: 100px;
 }
-.main{
-  background-color: aqua;
-  padding: 30px 30px;
-  
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
+
 .title{
   
   font-size: 100px;
@@ -159,6 +153,9 @@ body{
   border-radius: 10px;
   font-weight: bold;
 }
+
+
+
 .hidden{
   display: none;
 }
